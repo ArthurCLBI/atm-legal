@@ -4,7 +4,7 @@
 
 This Privacy Policy describes how ATM (the "App") collects, uses, and protects your information when you use it on iOS or macOS.
 
-ATM is developed and operated by **Arthur Fedoruk**, an individual developer ("we", "us", "our"). If you have questions, contact **arthur.f@calleague.com**.
+ATM is developed and operated by **Artur Fedoruk**, an individual developer ("we", "us", "our"). If you have questions, contact **arthur.f@calleague.com**.
 
 ---
 
@@ -141,7 +141,7 @@ If we update this Policy, we will post the new version at this URL and update th
 
 For any questions about this Policy or your data, contact:
 
-**Arthur Fedoruk**
+**Artur Fedoruk**
 Email: **arthur.f@calleague.com**
 
 ---
