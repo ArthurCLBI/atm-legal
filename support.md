@@ -68,4 +68,4 @@ I read every report.
 
 ---
 
-*ATM is developed and maintained by Arthur Fedoruk as an individual project. There is no official support phone line — email is the best channel.*
+*ATM is developed and maintained by Artur Fedoruk as an individual project. There is no official support phone line — email is the best channel.*
